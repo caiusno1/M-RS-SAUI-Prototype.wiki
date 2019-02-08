@@ -1,3 +1,3 @@
-M@RS SAUI   An Approach for Self Adaptive User Interfaces with an Models@run.time approach
+# M@RS SAUI   An Approach for Self Adaptive User Interfaces with an Models@run.time approach
 This projekt is a prototype for a library written for Angular to capture the Researchtopic "Self-Adaptive Userinterfaces". It is typical that self adaptive Userinterfaces are generated from some kind of model. There exists also some approaches for Self-Adaptive User Interfaces using models@run.time. I want to review this projects and implement a module for the well known Angular Framework to support such self-adaptive Userinterfaces and made it a user quiete easy to use them for their project by providing a simple dsl for definition of UI(-Model) and Adaptation(-Model)
 
