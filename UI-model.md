@@ -1,2 +1,1 @@
 # UI-model
-The UI-metamodel is based on a simplified IFML-Metamodel, which was created due to a miniproject in the MBSE-lecture at the University of Paderborn by Yan Scholten, Stefan Werner, Stefan Kozitzki, Bernd Löhr with small modifications. To be based on some kind of emf-metamodel has the advantage that we could check our modeltransformation logic against the implemenatation in Eclipse (with high probability the eMoflon-toolsuite)
